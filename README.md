@@ -16,14 +16,13 @@ Proyek ini dibuat untuk memenuhi tugas Ujian Akhir Praktikum (UAP) Pembelajaran 
 
 *(Akan dilengkapi setelah aplikasi berhasil dibuat)*
 
-## 3. Deskripsi Model
-
+3. Deskripsi Model
 Proyek ini menggunakan metode Machine Learning untuk melakukan prediksi kepuasan penumpang maskapai.
 
 Model yang digunakan:
-
-1. **[Nama Model 1]**
-2. **[Nama Model 2]**
+1. Random Forest
+2. XGBoost
+3. Neural Network
 
 ## 4. Hasil dan Analisis
 
