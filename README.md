@@ -48,8 +48,3 @@ Bagian ini akan menampilkan hasil evaluasi model, meliputi:
 - Seaborn
 - [Framework aplikasi, jika digunakan]
 
-## 7. Author
-
-**Muhammad Razya Saleh**
-
-GitHub: [mohammadr azyas aleh-design](https://github.com/mohammadr azyas aleh-design)
