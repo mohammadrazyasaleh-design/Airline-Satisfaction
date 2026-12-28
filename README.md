@@ -114,6 +114,7 @@ The following table presents the accuracy achieved by each model.
 The chart below shows the accuracy comparison of the three Machine Learning models.
 
 ![Model Accuracy Comparison](https://github.com/mohammadrazyasaleh-design/Airline-Satisfaction/raw/main/results/model_accuracy_comparison.png)
+.
 
 ### 📑 Performance Summary
 
