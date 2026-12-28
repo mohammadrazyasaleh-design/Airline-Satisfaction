@@ -1,60 +1,123 @@
-# Airline-Satisfaction: Sistem Prediksi Kepuasan Penumpang Maskapai Menggunakan Machine Learning
+# ✈️ Airline Satisfaction Prediction
 
-## 1. Deskripsi Proyek
+### Machine Learning-Based Airline Passenger Satisfaction Prediction
 
-Airline-Satisfaction merupakan proyek Machine Learning yang bertujuan untuk memprediksi tingkat kepuasan penumpang terhadap layanan maskapai penerbangan berdasarkan beberapa faktor, seperti pelayanan, kenyamanan, fasilitas, dan pengalaman selama penerbangan.
+Aplikasi berbasis Machine Learning untuk memprediksi tingkat kepuasan penumpang maskapai penerbangan berdasarkan pengalaman dan layanan selama perjalanan.
 
-Proyek ini dibuat untuk memenuhi tugas Ujian Akhir Praktikum (UAP) Pembelajaran Mesin.
+**Python** · **Streamlit** · **Scikit-learn** · **XGBoost** · **TensorFlow/Keras**
 
-- **Tema:** Transportation / Aviation
-- **Jenis Data:** Dataset Penumpang Maskapai
-- **Metode:** Machine Learning
-- **Bahasa Pemrograman:** Python
-- **Framework Aplikasi:** Streamlit
-- **Status Proyek:** 🚧 Dalam Pengembangan (*In Progress*)
+---
 
-## 2. Langkah-langkah Instalasi
+## 📋 Table of Contents
 
-Bagian instalasi akan dilengkapi setelah proses pengembangan aplikasi selesai.
+- [Overview](#overview)
+- [Academic Context](#academic-context)
+- [Dataset](#dataset)
+- [Data Preprocessing](#data-preprocessing)
+- [Machine Learning Models](#machine-learning-models)
+- [Model Performance](#model-performance)
+- [Key Features](#key-features)
+- [Installation](#installation)
+- [Usage](#usage)
+- [Live Demo](#live-demo)
+- [Project Structure](#project-structure)
+- [Technologies Used](#technologies-used)
+- [Future Improvements](#future-improvements)
+- [Contributors](#contributors)
 
-Tahapan yang direncanakan meliputi:
+---
 
-1. Menyiapkan lingkungan Python.
-2. Menginstal library yang dibutuhkan.
-3. Menyiapkan dataset dan model Machine Learning.
-4. Menjalankan aplikasi menggunakan Streamlit.
+## 🎯 Overview
 
-## 3. Deskripsi Model
+Airline Satisfaction Prediction is a Machine Learning project designed to predict airline passenger satisfaction based on passenger characteristics, travel information, and service ratings.
 
-Proyek ini menggunakan metode Machine Learning untuk melakukan prediksi kepuasan penumpang maskapai.
+The project uses classification algorithms to identify whether a passenger is satisfied or neutral/dissatisfied with the airline services.
 
-Model yang digunakan:
+## 🎓 Academic Context
 
-1. **Random Forest**
-2. **XGBoost**
-3. **Neural Network**
+- **Developer:** Muhammad Razya Saleh
+- **Student ID (NIM):** 202510370110298
+- **Institution:** Universitas Muhammadiyah Malang
+- **Course:** Machine Learning
+- **Theme:** Transportation
+- **Data Type:** Tabular Data
+- **Project Type:** Machine Learning Web Application
 
-Ketiga model tersebut digunakan untuk mempelajari pola data penumpang dan menghasilkan prediksi tingkat kepuasan terhadap layanan maskapai penerbangan.
+## 📊 Dataset
 
-## 4. Hasil dan Analisis
+- **Dataset:** Airline Passenger Satisfaction
+- **Source:** Kaggle
+- **Publisher:** teejmahal20
+- **Training Data:** 103,904 records
+- **Testing Data:** 25,976 records
+- **Target:** Passenger Satisfaction
 
-Pada tahap ini, proses evaluasi model masih menjadi bagian dari pengembangan proyek.
+Dataset: https://www.kaggle.com/datasets/teejmahal20/airline-passenger-satisfaction
 
-Beberapa metrik evaluasi yang akan digunakan meliputi:
+## ⚙️ Data Preprocessing
 
-- Accuracy
-- Precision
-- Recall
-- F1-Score
-- Confusion Matrix
+The preprocessing process includes:
 
-Hasil evaluasi dan analisis performa masing-masing model akan ditambahkan setelah seluruh proses pengujian selesai dilakukan.
+- Removing unnecessary columns.
+- Handling missing values.
+- Separating numerical and categorical features.
+- Encoding categorical variables.
+- Preparing training and testing data.
 
-## 5. Tautan Demo Langsung
+## 🧠 Machine Learning Models
 
-Link demo aplikasi akan ditambahkan setelah proses pengembangan dan deployment selesai dilakukan.
+Three Machine Learning models are used:
 
-## 6. Teknologi yang Digunakan
+1. Random Forest
+2. XGBoost
+3. Neural Network
+
+## 📈 Model Performance
+
+| Model | Accuracy |
+|---|---:|
+| Random Forest | 96.34% |
+| XGBoost | 96.25% |
+| Neural Network | 96.21% |
+
+The models are compared based on their classification performance.
+
+## 🎨 Key Features
+
+- Passenger satisfaction prediction.
+- Interactive web dashboard.
+- Comparison of Machine Learning models.
+- Display of prediction results.
+
+## 🚀 Installation
+
+Installation instructions will be provided as the project documentation is completed.
+
+## 💻 Usage
+
+The application is developed using Streamlit and Python.
+
+## 🌐 Live Demo
+
+The application deployment is currently in progress.
+
+## 📁 Project Structure
+
+```text
+Airline-Satisfaction/
+├── .streamlit/
+│   └── config.toml
+├── dataset/
+├── models/
+├── venv/
+├── .gitignore
+├── app.py
+├── README.md
+├── requirements.txt
+└── train.py
+```
+
+## 🛠️ Technologies Used
 
 - Python
 - Pandas
@@ -62,21 +125,24 @@ Link demo aplikasi akan ditambahkan setelah proses pengembangan dan deployment s
 - Scikit-learn
 - XGBoost
 - TensorFlow / Keras
-- Matplotlib
-- Seaborn
 - Streamlit
 - Joblib
 
-## 7. Tahapan Pengembangan
+## 🔮 Future Improvements
 
-- [x] Menentukan tema dan tujuan proyek.
-- [x] Mengumpulkan dataset.
-- [x] Melakukan preprocessing data.
-- [x] Mengembangkan model Machine Learning.
-- [ ] Melakukan evaluasi dan analisis model.
-- [ ] Menyelesaikan pengembangan aplikasi web.
-- [ ] Melakukan deployment aplikasi.
+- Improve the application interface.
+- Complete application deployment.
+- Improve project documentation.
+- Add further model evaluation and analysis.
+
+## 👨‍💻 Contributors
+
+**Muhammad Razya Saleh**
+
+Universitas Muhammadiyah Malang
+
+GitHub: https://github.com/mohammadrazyasaleh-design
 
 ---
 
-**Proyek ini masih dalam tahap pengembangan dan akan terus diperbarui sesuai dengan proses pengerjaan Ujian Akhir Praktikum (UAP) Pembelajaran Mesin.**
+*Machine Learning Project — Universitas Muhammadiyah Malang*
