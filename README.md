@@ -1,145 +1,148 @@
-# ✈️ Prediksi Kepuasan Penumpang Maskapai Penerbangan
+# ✈️ Airline Passenger Satisfaction Prediction
 
-**Prediksi Kepuasan Penumpang Maskapai Berbasis Machine Learning**
+**Machine Learning-Based Airline Passenger Satisfaction Prediction**
 
-Memprediksi tingkat kepuasan penumpang maskapai penerbangan menggunakan Machine Learning.
+![Python](https://img.shields.io/badge/Python-3.12-blue)
+![Machine Learning](https://img.shields.io/badge/Machine%20Learning-Scikit--learn-orange)
+![Streamlit](https://img.shields.io/badge/Web%20App-Streamlit-red)
+![TensorFlow](https://img.shields.io/badge/Deep%20Learning-TensorFlow-orange)
 
-**Analisis · Prediksi · Evaluasi**
+Predicting airline passenger satisfaction through machine learning.
+
+**Analyze · Predict · Evaluate**
 
 ---
 
-## 📋 Daftar Isi
+## 📋 Table of Contents
 
-- Gambaran Umum
-- Tujuan Proyek
-- Dataset
-- Prapemrosesan Data
-- Model Machine Learning
-- Perbandingan Performa & Visualisasi Pelatihan
-- Pratinjau Proyek
-- Fitur Utama
-- Teknologi yang Digunakan
-- Instalasi
-- Cara Penggunaan
-- Demo Aplikasi
-- Struktur Proyek
-- Pengembangan Selanjutnya
-- Kesimpulan
-- Referensi
-- Lisensi
+- [Overview](#-overview)
+- [Project Objectives](#-project-objectives)
+- [Dataset](#-dataset)
+- [Data Preprocessing](#-data-preprocessing)
+- [Machine Learning Models](#-machine-learning-models)
+- [Performance Comparison & Training Visualization](#-performance-comparison--training-visualization)
+- [Project Preview](#-project-preview)
+- [Key Features](#-key-features)
+- [Technologies Used](#-technologies-used)
+- [Installation](#-installation)
+- [Usage](#-usage)
+- [Live Demo](#-live-demo)
+- [Project Structure](#-project-structure)
+- [Future Improvements](#-future-improvements)
+- [Conclusion](#-conclusion)
+- [References](#-references)
+- [License](#-license)
 
-## 🎯 Gambaran Umum
+## 🎯 Overview
 
-Airline Passenger Satisfaction Prediction merupakan proyek Machine Learning yang dirancang untuk memprediksi tingkat kepuasan penumpang terhadap layanan maskapai penerbangan berdasarkan pengalaman perjalanan mereka.
+Airline Passenger Satisfaction Prediction is a Machine Learning project designed to predict passenger satisfaction with airline services based on their travel experience.
 
-Proyek ini menggunakan informasi penumpang, detail penerbangan, serta penilaian terhadap layanan maskapai untuk mengelompokkan penumpang ke dalam dua kategori:
+The project uses passenger information, flight details, and service ratings to classify passengers into two categories:
 
-- **Puas (Satisfied)**
-- **Netral atau Tidak Puas (Neutral or Dissatisfied)**
+- **Satisfied**
+- **Neutral or Dissatisfied**
 
-Tiga algoritma Machine Learning diterapkan dan dibandingkan untuk mengetahui performa prediksinya.
+Three Machine Learning algorithms are implemented and compared to evaluate their prediction performance.
 
-Hasil prediksi ditampilkan melalui aplikasi web interaktif yang dikembangkan menggunakan Streamlit.
+The prediction results are presented through an interactive web application developed using Streamlit.
 
-### 🌟 Keunggulan Proyek
+### 🌟 Project Highlights
 
-- Menggunakan tiga model Machine Learning, yaitu Random Forest, XGBoost, dan Neural Network.
-- Menggunakan dataset Airline Passenger Satisfaction dari Kaggle.
-- Melakukan prapemrosesan data dan evaluasi model.
-- Membandingkan performa model berdasarkan akurasi pengujian.
-- Menyediakan aplikasi Streamlit interaktif untuk memprediksi kepuasan penumpang.
-- Random Forest memperoleh akurasi pengujian tertinggi sebesar **96,34%**.
+- Three Machine Learning models: Random Forest, XGBoost, and Neural Network.
+- Uses the Airline Passenger Satisfaction dataset from Kaggle.
+- Includes data preprocessing and model evaluation.
+- Compares model performance using test accuracy.
+- Interactive Streamlit application for passenger satisfaction prediction.
+- Random Forest achieved the highest test accuracy of **96.34%**.
 
-## 🎓 Tujuan Proyek
+## 🎓 Project Objectives
 
-1. Menganalisis faktor-faktor yang dapat memengaruhi kepuasan penumpang maskapai penerbangan.
-2. Membangun model Machine Learning untuk memprediksi kepuasan penumpang.
-3. Membandingkan performa tiga algoritma Machine Learning.
-4. Mengembangkan aplikasi web interaktif sederhana untuk melakukan prediksi.
+1. Analyze factors that may influence airline passenger satisfaction.
+2. Build Machine Learning models to predict passenger satisfaction.
+3. Compare the performance of three Machine Learning algorithms.
+4. Develop a simple interactive web application for prediction.
 
 ## 📊 Dataset
 
-### Informasi Dataset
+### Dataset Information
 
-| Atribut | Keterangan |
+| Attribute | Description |
 |---|---|
 | Dataset | Airline Passenger Satisfaction |
-| Sumber | Kaggle |
-| Pengunggah | teejmahal20 |
-| Data Pelatihan | 103.904 baris |
-| Data Pengujian | 25.976 baris |
-| Fitur | Informasi penumpang, penerbangan, dan layanan |
-| Target | Kepuasan |
-| Jenis Data | Tabular |
+| Source | Kaggle |
+| Publisher | teejmahal20 |
+| Training Data | 103,904 rows |
+| Testing Data | 25,976 rows |
+| Features | Passenger, flight, and service information |
+| Target | Satisfaction |
+| Data Type | Tabular |
 
-**Sumber Dataset:** [Airline Passenger Satisfaction Dataset – Kaggle](https://www.kaggle.com/datasets/teejmahal20/airline-passenger-satisfaction)
+**Dataset Source:** [Airline Passenger Satisfaction Dataset – Kaggle](https://www.kaggle.com/datasets/teejmahal20/airline-passenger-satisfaction)
 
-### Fitur Dataset
+### Dataset Features
 
-Dataset berisi informasi mengenai:
+The dataset contains information about:
 
-- Karakteristik penumpang, seperti jenis kelamin, usia, dan tipe pelanggan.
-- Jenis perjalanan dan kelas penerbangan.
-- Jarak penerbangan.
-- Penilaian terhadap fasilitas dan layanan maskapai.
-- Kenyamanan waktu keberangkatan dan kedatangan.
-- Keterlambatan keberangkatan dan kedatangan.
-- Tingkat kepuasan penumpang.
+- Passenger characteristics, including gender, age, and customer type.
+- Travel type and flight class.
+- Flight distance.
+- Ratings of airline facilities and services.
+- Departure and arrival convenience.
+- Departure and arrival delays.
+- Passenger satisfaction.
 
-### 🎯 Kategori Target Prediksi
+### 🎯 Target Classification
 
-| Kategori | Keterangan |
+| Class | Description |
 |---|---|
-| Puas (Satisfied) | Penumpang merasa puas terhadap layanan maskapai |
-| Netral atau Tidak Puas | Penumpang merasa netral atau tidak puas terhadap layanan maskapai |
+| Satisfied | Passenger is satisfied with the airline service |
+| Neutral or Dissatisfied | Passenger is neutral or dissatisfied with the airline service |
 
-## ⚙️ Prapemrosesan Data
+## ⚙️ Data Preprocessing
 
-Sebelum proses pelatihan model dilakukan, dataset diproses terlebih dahulu untuk mempersiapkan data agar dapat digunakan dalam Machine Learning.
+Before training, the dataset is processed to prepare the features for Machine Learning.
 
-Tahapan prapemrosesan data meliputi:
+The preprocessing workflow includes:
 
-1. Memuat dataset pelatihan dan pengujian.
-2. Menghapus kolom yang tidak diperlukan.
-3. Menangani data yang memiliki nilai kosong.
-4. Memisahkan fitur numerik dan kategorikal.
-5. Melakukan encoding pada fitur kategorikal.
-6. Mempersiapkan variabel target.
-7. Mengubah data menggunakan pipeline prapemrosesan.
+1. Loading the training and testing datasets.
+2. Removing unnecessary columns.
+3. Handling missing values.
+4. Separating numerical and categorical features.
+5. Encoding categorical features.
+6. Preparing the target variable.
+7. Transforming the data using a preprocessing pipeline.
 
-Pipeline prapemrosesan yang sama juga digunakan ketika menyiapkan data masukan untuk proses prediksi.
+The same preprocessing pipeline is used when preparing input data for prediction.
 
-## 🏗️ Model Machine Learning
+## 🏗️ Machine Learning Models
 
-Dalam proyek ini digunakan tiga algoritma Machine Learning.
+Three algorithms are used in this project.
 
 ### 1. Random Forest
 
-Random Forest merupakan algoritma ensemble learning yang menggabungkan beberapa Decision Tree untuk menghasilkan prediksi.
+Random Forest is an ensemble learning algorithm that combines multiple decision trees to produce predictions.
 
-**Karakteristik:**
-
-- Menggunakan banyak Decision Tree.
-- Menggabungkan hasil prediksi dari beberapa pohon keputusan.
-- Dapat menangani fitur numerik dan kategorikal setelah melalui prapemrosesan.
-- Memiliki performa klasifikasi yang baik.
+**Characteristics:**
+- Uses multiple decision trees.
+- Combines predictions from different trees.
+- Can handle numerical and categorical features after preprocessing.
+- Provides strong classification performance.
 
 ### 2. XGBoost
 
-XGBoost merupakan algoritma gradient boosting yang membangun Decision Tree secara berurutan untuk meningkatkan performa prediksi.
+XGBoost is a gradient boosting algorithm that builds decision trees sequentially to improve prediction performance.
 
-**Karakteristik:**
-
-- Menggunakan metode gradient boosting.
-- Mengoptimalkan kesalahan prediksi selama proses pelatihan.
-- Efisien untuk dataset terstruktur dan tabular.
-- Mendukung tugas klasifikasi.
+**Characteristics:**
+- Uses gradient boosting.
+- Optimizes prediction errors during training.
+- Efficient for structured and tabular datasets.
+- Supports classification tasks.
 
 ### 3. Neural Network
 
-Neural Network merupakan model Deep Learning yang mempelajari pola dari data melalui beberapa lapisan yang saling terhubung.
+Neural Network is a deep learning model that learns patterns from data through interconnected layers.
 
-**Gambaran Arsitektur:**
+**Architecture Overview:**
 
 ```text
 Input Layer
@@ -152,152 +155,159 @@ Dense Layer (64, ReLU)
     ↓
 Output Layer (1, Sigmoid)
     ↓
-Prediksi
+Prediction
 ```
 
-**Konfigurasi Pelatihan:**
-
+**Training Configuration:**
 - Optimizer: Adam
-- Fungsi Loss: Binary Crossentropy
-- Epoch: 10
+- Loss Function: Binary Crossentropy
+- Epochs: 10
 - Batch Size: 32
 - Validation Split: 20%
 
-## 📈 Perbandingan Performa & Visualisasi Pelatihan
+## 📈 Performance Comparison & Training Visualization
 
-Bagian ini menampilkan hasil evaluasi dan visualisasi perbandingan dari tiga model Machine Learning, yaitu Random Forest, XGBoost, dan Neural Network.
+This section presents the evaluation results and visual comparisons of the three Machine Learning models: Random Forest, XGBoost, and Neural Network.
 
-### 🏆 Perbandingan Akurasi Keseluruhan Model
+### 🏆 Overall Model Accuracy
 
-Ketiga model dievaluasi menggunakan dataset pengujian.
+All three models are evaluated using the testing dataset.
 
-| Model | Akurasi Pengujian |
+| Model | Test Accuracy |
 |---|---:|
-| Random Forest | **96,34%** |
-| XGBoost | 96,25% |
-| Neural Network | 96,24% |
+| Random Forest | **96.34%** |
+| XGBoost | 96.25% |
+| Neural Network | 96.24% |
 
-### 1. Grafik Perbandingan Akurasi Model
+### 1. Model Accuracy Comparison
 
-Grafik ini menunjukkan perbandingan nilai akurasi pengujian dari ketiga model Machine Learning.
+This graph illustrates the comparison of test accuracy between the three Machine Learning models.
 
-### 2. Grafik Perbandingan Metrik Evaluasi
+![Model Accuracy Comparison](results/model_accuracy_comparison.png)
 
-Grafik ini digunakan untuk membandingkan metrik evaluasi, seperti Accuracy, Precision, Recall, dan F1-Score dari ketiga model.
+### 2. Model Metrics Comparison
 
-### 3. Perbandingan Confusion Matrix
+This graph compares the evaluation metrics, including Accuracy, Precision, Recall, and F1-Score, across the three models.
 
-Confusion Matrix digunakan untuk menampilkan jumlah prediksi yang benar dan salah dari setiap model.
+![Model Metrics Comparison](results/model_metrics_comparison.png)
 
-### 4. Kurva Akurasi Pelatihan
+### 3. Confusion Matrix Comparison
 
-Kurva akurasi pelatihan menunjukkan perubahan nilai akurasi data pelatihan dan validasi selama setiap epoch.
+The confusion matrix illustrates the correct and incorrect predictions made by each model.
 
-### 5. Kurva Loss Pelatihan
+![Confusion Matrix Comparison](results/confusion_matrix_comparison.png)
 
-Kurva loss pelatihan menunjukkan perubahan nilai kesalahan model pada data pelatihan dan validasi selama proses pelatihan berlangsung.
+### 4. Training Accuracy Curve
 
-### 🥇 Model Terbaik
+The training accuracy curve shows the changes in training and validation accuracy during each epoch.
 
-Random Forest memperoleh akurasi pengujian tertinggi sebesar **96,34%**, diikuti oleh XGBoost sebesar 96,25% dan Neural Network sebesar 96,24%.
+![Training Accuracy Curve](results/training_accuracy_comparison.png)
 
-Hasil tersebut menunjukkan bahwa ketiga model berhasil memperoleh akurasi pengujian di atas 96% pada dataset kepuasan penumpang maskapai penerbangan.
+### 5. Training Loss Curve
 
-## 📸 Pratinjau Proyek
+The training loss curve shows the changes in training and validation loss during the training process.
 
-### 1. Tampilan Dashboard Aplikasi
+![Training Loss Curve](results/training_loss_comparison.png)
 
-### 2. Banner Proyek
+### 🥇 Best Model
 
-## 🎨 Fitur Utama
+Random Forest achieved the highest test accuracy of **96.34%**, followed by XGBoost at 96.25% and Neural Network at 96.24%.
 
-### 🏠 Prediksi Kepuasan Penumpang
+The results show that all three models achieved accuracy above 96% on the test dataset.
 
-- Memasukkan informasi penumpang dan penerbangan.
-- Memberikan penilaian terhadap layanan maskapai.
-- Mengirimkan data untuk diprediksi.
-- Menampilkan hasil prediksi kategori kepuasan penumpang.
+## 📸 Project Preview
 
-### 🤖 Model Machine Learning
+### 1. Application Dashboard
 
-- Prediksi menggunakan Random Forest.
-- Prediksi menggunakan XGBoost.
-- Prediksi menggunakan Neural Network.
+![Airline Satisfaction Dashboard](static/dashboard.png)
 
-### 📊 Perbandingan Model
+### 2. Project Banner
 
-- Membandingkan akurasi dari ketiga model.
-- Melihat hasil evaluasi model.
-- Mengetahui model dengan akurasi tertinggi.
+![Airline Satisfaction Banner](static/banner.png)
 
-### 🌐 Aplikasi Web Interaktif
+## 🎨 Key Features
 
-- Dikembangkan menggunakan Streamlit.
-- Memiliki tampilan sederhana dan mudah digunakan.
-- Menampilkan hasil prediksi secara interaktif.
+### 🏠 Passenger Satisfaction Prediction
 
-## 🛠️ Teknologi yang Digunakan
+- Enter passenger and flight information.
+- Provide ratings for airline services.
+- Submit the information for prediction.
+- Display the predicted passenger satisfaction category.
 
-### Bahasa Pemrograman
+### 🤖 Machine Learning Models
 
+- Random Forest prediction.
+- XGBoost prediction.
+- Neural Network prediction.
+
+### 📊 Model Comparison
+
+- Compare the accuracy of three models.
+- View model evaluation results.
+- Identify the model with the highest accuracy.
+
+### 🌐 Interactive Web Application
+
+- Developed using Streamlit.
+- Simple and user-friendly interface.
+- Displays prediction results interactively.
+
+## 🛠️ Technologies Used
+
+### Programming Language
 - Python
 
-### Machine Learning dan Deep Learning
-
+### Machine Learning and Deep Learning
 - Scikit-learn
 - XGBoost
 - TensorFlow / Keras
 
-### Pengolahan Data
-
+### Data Processing
 - Pandas
 - NumPy
 - Joblib
 
-### Visualisasi Data
-
+### Data Visualization
 - Matplotlib
 - Seaborn
 
-### Pengembangan Web
-
+### Web Development
 - Streamlit
 
-### Alat Pengembangan
-
+### Development Tools
 - Visual Studio Code
 - Jupyter Notebook
 - Git
 - GitHub
 
-## 🚀 Instalasi
+## 🚀 Installation
 
-### Persyaratan
+### Prerequisites
 
 - Python 3.12
 - Git
 - pip
-- Visual Studio Code (disarankan)
+- Visual Studio Code (recommended)
 
-### Langkah 1: Clone Repository
+### Step 1: Clone Repository
 
 ```bash
 git clone https://github.com/mohammadrazyasaleh-design/Airline-Satisfaction.git
 ```
 
-### Langkah 2: Masuk ke Direktori Proyek
+### Step 2: Enter Project Directory
 
 ```bash
 cd Airline-Satisfaction
 ```
 
-### Langkah 3: Membuat Virtual Environment
+### Step 3: Create Virtual Environment
 
 ```bash
 python -m venv venv
 ```
 
-### Langkah 4: Mengaktifkan Virtual Environment
+### Step 4: Activate Virtual Environment
 
 Windows PowerShell:
 
@@ -305,37 +315,37 @@ Windows PowerShell:
 .\venv\Scripts\Activate.ps1
 ```
 
-### Langkah 5: Menginstal Dependencies
+### Step 5: Install Dependencies
 
 ```bash
 pip install -r requirements.txt
 ```
 
-### Langkah 6: Menjalankan Aplikasi
+### Step 6: Run the Application
 
 ```bash
 streamlit run app.py
 ```
 
-Buka alamat URL lokal yang ditampilkan pada terminal untuk mengakses aplikasi.
+Open the local URL displayed in the terminal to access the application.
 
-## 💻 Cara Penggunaan
+## 💻 Usage
 
-1. Buka aplikasi web Airline Satisfaction.
-2. Masukkan informasi penumpang yang diperlukan.
-3. Pilih atau masukkan informasi penerbangan dan penilaian layanan.
-4. Kirim data yang telah dimasukkan.
-5. Lihat hasil prediksi kepuasan penumpang.
+1. Open the Airline Satisfaction web application.
+2. Enter the required passenger information.
+3. Select or provide the relevant flight and service ratings.
+4. Submit the input data.
+5. View the predicted passenger satisfaction result.
 
-## 🌐 Demo Aplikasi
+## 🌐 Live Demo
 
-### 🚀 Coba Aplikasi Prediksi Kepuasan Penumpang Maskapai
+### 🚀 Try Airline Passenger Satisfaction Prediction
 
-[**Buka Aplikasi Streamlit**](https://airline-satisfaction-vaxhu7tck6magzmtgxgmqg.streamlit.app/)
+**[Open Streamlit Application](https://airline-satisfaction-vaxhu7tck6magzmtgxgmqg.streamlit.app/)**
 
-Aplikasi ini menyediakan tampilan interaktif untuk memprediksi kepuasan penumpang maskapai penerbangan menggunakan model Machine Learning yang telah dilatih.
+The application provides an interactive interface for predicting airline passenger satisfaction using the trained Machine Learning models.
 
-## 📁 Struktur Proyek
+## 📁 Project Structure
 
 ```text
 Airline-Satisfaction/
@@ -369,45 +379,45 @@ Airline-Satisfaction/
     └── dashboard.png
 ```
 
-*Struktur di atas menggambarkan susunan file proyek yang direncanakan. Pastikan seluruh folder dan file gambar benar-benar tersedia di repository sebelum menggunakan jalur tersebut.*
+*The structure above describes the intended project files. Make sure the image files and folders exist in the repository before relying on these paths.*
 
-## 🔮 Pengembangan Selanjutnya
+## 🔮 Future Improvements
 
-Beberapa pengembangan yang dapat dilakukan untuk proyek ini antara lain:
+Some possible improvements for this project include:
 
-- Menambahkan metrik evaluasi lainnya, seperti Precision, Recall, dan F1-Score.
-- Meningkatkan tampilan antarmuka aplikasi.
-- Menambahkan visualisasi perbandingan model yang lebih terperinci.
-- Mencoba algoritma Machine Learning lainnya.
-- Meningkatkan performa prediksi melalui hyperparameter tuning.
-- Menambahkan riwayat prediksi dan fitur pengunduhan laporan.
+- Adding more evaluation metrics such as precision, recall, and F1-score.
+- Improving the application interface.
+- Adding more detailed model comparison visualizations.
+- Exploring additional Machine Learning algorithms.
+- Improving prediction performance through hyperparameter tuning.
+- Adding prediction history and downloadable reports.
 
-## 📝 Kesimpulan
+## 📝 Conclusion
 
-Proyek ini berhasil menerapkan tiga algoritma Machine Learning untuk memprediksi kepuasan penumpang maskapai penerbangan.
+This project successfully implements three Machine Learning algorithms to predict airline passenger satisfaction.
 
-Berdasarkan hasil evaluasi, Random Forest memperoleh akurasi pengujian tertinggi sebesar 96,34%, diikuti oleh XGBoost dan Neural Network.
+Based on the evaluation results, Random Forest achieved the highest test accuracy of 96.34%, followed by XGBoost and Neural Network.
 
-Aplikasi Streamlit mempermudah proses prediksi melalui antarmuka web yang interaktif.
+The Streamlit application makes the prediction process more accessible through an interactive web interface.
 
-## 📚 Referensi
+## 📚 References
 
 - [Airline Passenger Satisfaction Dataset – Kaggle](https://www.kaggle.com/datasets/teejmahal20/airline-passenger-satisfaction)
-- [Dokumentasi Scikit-learn](https://scikit-learn.org/stable/)
-- [Dokumentasi XGBoost](https://xgboost.readthedocs.io/)
-- [Dokumentasi TensorFlow](https://www.tensorflow.org/)
-- [Dokumentasi Streamlit](https://docs.streamlit.io/)
+- [Scikit-learn Documentation](https://scikit-learn.org/stable/)
+- [XGBoost Documentation](https://xgboost.readthedocs.io/)
+- [TensorFlow Documentation](https://www.tensorflow.org/)
+- [Streamlit Documentation](https://docs.streamlit.io/)
 
-## 📄 Lisensi
+## 📄 License
 
-Proyek ini dibuat untuk keperluan pembelajaran dan akademik.
+This project is intended for educational and academic purposes.
 
 ---
 
-**Proyek:** Prediksi Kepuasan Penumpang Maskapai Penerbangan
+**Project:** Airline Passenger Satisfaction Prediction
 
 **Repository:** [Airline-Satisfaction](https://github.com/mohammadrazyasaleh-design/Airline-Satisfaction)
 
-**Aplikasi:** [Demo Langsung Streamlit](https://airline-satisfaction-vaxhu7tck6magzmtgxgmqg.streamlit.app/)
+**Application:** [Streamlit Live Demo](https://airline-satisfaction-vaxhu7tck6magzmtgxgmqg.streamlit.app/)
 
-⭐ Jika proyek ini bermanfaat, jangan ragu untuk memberikan bintang pada repository GitHub!
+⭐ If you find this project useful, consider giving the repository a star!
