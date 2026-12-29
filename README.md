@@ -113,8 +113,27 @@ The following table presents the accuracy achieved by each model.
 
 The chart below shows the accuracy comparison of the three Machine Learning models.
 
-![Model Accuracy Comparison](model_accuracy_comparison.png)
+![Model Accuracy Comparison](results/model_accuracy_comparison.png)
 
+## Confusion Matrix Comparison
+
+Confusion Matrix digunakan untuk melihat perbandingan hasil prediksi dan data sebenarnya dari ketiga model Machine Learning.
+
+### Perbandingan Ketiga Model
+
+![Confusion Matrix Comparison](results/confusion_matrix_comparison.png)
+
+### Random Forest
+
+![Random Forest Confusion Matrix](results/confusion_matrix_random_forest.png)
+
+### XGBoost
+
+![XGBoost Confusion Matrix](results/confusion_matrix_xgboost.png)
+
+### Neural Network
+
+![Neural Network Confusion Matrix](results/confusion_matrix_neural_network.png)
 
 ### 📑 Performance Summary
 
