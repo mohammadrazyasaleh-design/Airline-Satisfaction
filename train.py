@@ -1,13 +1,19 @@
 
 import pandas as pd
+import os
+import matplotlib.pyplot as plt
 
 from sklearn.compose import ColumnTransformer
 from sklearn.preprocessing import OneHotEncoder, StandardScaler
 from sklearn.impute import SimpleImputer
 from sklearn.pipeline import Pipeline
 from sklearn.ensemble import RandomForestClassifier
-from sklearn.metrics import accuracy_score, classification_report
-
+from sklearn.metrics import (
+    accuracy_score,
+    classification_report,
+    confusion_matrix,
+    ConfusionMatrixDisplay
+)
 # 1. Membaca dataset
 train_data = pd.read_csv("dataset/train.csv")
 test_data = pd.read_csv("dataset/test.csv")
@@ -191,6 +197,10 @@ joblib.dump(random_forest, "models/random_forest.pkl")
 joblib.dump(xgboost_model, "models/xgboost_model.pkl")
 
 # Menyimpan model Neural Network
-neural_network.save("models/neural_network.keras")
+# Menyimpan model Neural Network
+neural_network.save(
+    "models/neural_network.keras",
+    save_format="keras"
+)
 
 print("\n===== SEMUA MODEL BERHASIL DISIMPAN =====")
