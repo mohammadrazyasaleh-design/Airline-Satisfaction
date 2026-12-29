@@ -236,21 +236,28 @@ if not st.session_state.splash_selesai:
 @st.cache_resource
 def load_models():
 
-    preprocessor = joblib.load(
-        "models/preprocessor.pkl"
-    )
+    try:
+        preprocessor = joblib.load("models/preprocessor.pkl")
+    except Exception as e:
+        raise RuntimeError(f"Preprocessor gagal dimuat: {e}")
 
-    random_forest = joblib.load(
-        "models/random_forest.pkl"
-    )
+    try:
+        random_forest = joblib.load("models/random_forest.pkl")
+    except Exception as e:
+        raise RuntimeError(f"Random Forest gagal dimuat: {e}")
 
-    xgboost_model = joblib.load(
-        "models/xgboost_model.pkl"
-    )
+    try:
+        xgboost_model = joblib.load("models/xgboost_model.pkl")
+    except Exception as e:
+        raise RuntimeError(f"XGBoost gagal dimuat: {e}")
 
-    neural_network = tf.keras.models.load_model(
-        "models/neural_network.keras"
-    )
+    try:
+        neural_network = tf.keras.models.load_model(
+        "models/neural_network.keras",
+         compile=False
+        )
+    except Exception as e:
+        raise RuntimeError(f"Neural Network gagal dimuat: {e}")
 
     return (
         preprocessor,
