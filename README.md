@@ -20,7 +20,7 @@ Predicting airline passenger satisfaction through machine learning.
 - [Dataset](#-dataset)
 - [Data Preprocessing](#-data-preprocessing)
 - [Machine Learning Models](#-machine-learning-models)
-- [Performance Comparison](#-performance-comparison)
+- [Performance Comparison & Training Visualization](#-performance-comparison--training-visualization)
 - [Project Preview](#-project-preview)
 - [Key Features](#-key-features)
 - [Technologies Used](#-technologies-used)
@@ -30,6 +30,7 @@ Predicting airline passenger satisfaction through machine learning.
 - [Project Structure](#-project-structure)
 - [Future Improvements](#-future-improvements)
 - [Conclusion](#-conclusion)
+- [References](#-references)
 - [License](#-license)
 
 ## 🎯 Overview
@@ -91,8 +92,6 @@ The dataset contains information about:
 - Passenger satisfaction.
 
 ### 🎯 Target Classification
-
-The prediction target consists of two categories:
 
 | Class | Description |
 |---|---|
@@ -166,7 +165,9 @@ Prediction
 - Batch Size: 32
 - Validation Split: 20%
 
-## 📈 Performance Comparison
+## 📈 Performance Comparison & Training Visualization
+
+This section presents the evaluation results and visual comparisons of the three Machine Learning models: Random Forest, XGBoost, and Neural Network.
 
 ### 🏆 Overall Model Accuracy
 
@@ -178,21 +179,41 @@ All three models are evaluated using the testing dataset.
 | XGBoost | 96.25% |
 | Neural Network | 96.24% |
 
-### Model Accuracy Visualization
+### 1. Model Accuracy Comparison
+
+This graph illustrates the comparison of test accuracy between the three Machine Learning models.
 
 ![Model Accuracy Comparison](results/model_accuracy_comparison.png)
 
-### 🥇 Best Model
+### 2. Model Metrics Comparison
 
-Random Forest achieved the highest accuracy of **96.34%**, followed by XGBoost at 96.25% and Neural Network at 96.24%.
+This graph compares the evaluation metrics, including Accuracy, Precision, Recall, and F1-Score, across the three models.
 
-The results show that all three models achieved accuracy above 96% on the test dataset.
+![Model Metrics Comparison](results/model_metrics_comparison.png)
 
-### Confusion Matrix
+### 3. Confusion Matrix Comparison
 
-The confusion matrix is used to examine the classification results and identify correct and incorrect predictions.
+The confusion matrix illustrates the correct and incorrect predictions made by each model.
 
 ![Confusion Matrix Comparison](results/confusion_matrix_comparison.png)
+
+### 4. Training Accuracy Curve
+
+The training accuracy curve shows the changes in training and validation accuracy during each epoch.
+
+![Training Accuracy Curve](results/training_accuracy_comparison.png)
+
+### 5. Training Loss Curve
+
+The training loss curve shows the changes in training and validation loss during the training process.
+
+![Training Loss Curve](results/training_loss_comparison.png)
+
+### 🥇 Best Model
+
+Random Forest achieved the highest test accuracy of **96.34%**, followed by XGBoost at 96.25% and Neural Network at 96.24%.
+
+The results show that all three models achieved accuracy above 96% on the test dataset.
 
 ## 📸 Project Preview
 
@@ -348,7 +369,10 @@ Airline-Satisfaction/
 ├── results/
 │   ├── model_comparison.csv
 │   ├── model_accuracy_comparison.png
-│   └── confusion_matrix_comparison.png
+│   ├── model_metrics_comparison.png
+│   ├── confusion_matrix_comparison.png
+│   ├── training_accuracy_comparison.png
+│   └── training_loss_comparison.png
 │
 └── static/
     ├── banner.png
