@@ -1,5 +1,12 @@
+# ✈️ Airline Passenger Satisfaction Prediction
 
-# Airline Passenger Satisfaction Prediction
+\<p align="center">
+&#x20; \<img src="static/banner.png" width="850" alt="Airline Passenger Satisfaction Banner">
+\</p>
+
+\<p align="center">
+&#x20; \<b>Machine Learning-Based Airline Passenger Satisfaction Prediction\</b>
+\</p>
 
 ## Deskripsi Project
 
@@ -18,21 +25,20 @@ Hasil prediksi ditampilkan melalui aplikasi web interaktif yang dibuat menggunak
 
 ## Dataset
 
-Dataset yang digunakan berasal dari Kaggle:
+Dataset berasal dari Kaggle:
 
 [Airline Passenger Satisfaction Dataset](https://www.kaggle.com/datasets/teejmahal20/airline-passenger-satisfaction)
 
 Dataset berisi informasi mengenai:
+
 - Identitas dan karakteristik penumpang.
 - Jenis perjalanan dan kelas penerbangan.
 - Jarak penerbangan.
-- Penilaian terhadap fasilitas dan pelayanan maskapai.
+- Penilaian fasilitas dan pelayanan maskapai.
 - Waktu keberangkatan dan keterlambatan penerbangan.
 - Tingkat kepuasan penumpang.
 
 ## Algoritma Machine Learning
-
-Tiga algoritma yang digunakan dalam proyek ini:
 
 1. Random Forest
 2. XGBoost
@@ -40,15 +46,29 @@ Tiga algoritma yang digunakan dalam proyek ini:
 
 ## Hasil Evaluasi Model
 
-Berikut hasil akurasi dari masing-masing model:
+| Model          | Akurasi |
+| -------------- | ------: |
+| Random Forest  |  96.34% |
+| XGBoost        |  96.25% |
+| Neural Network |  96.24% |
 
-| Model | Akurasi |
-|---|---:|
-| Random Forest | 96.34% |
-| XGBoost | 96.25% |
-| Neural Network | 96.24% |
+Berdasarkan hasil pengujian, Random Forest memperoleh akurasi tertinggi sebesar **96.34%**.
 
-Berdasarkan hasil pengujian, Random Forest memperoleh akurasi tertinggi sebesar 96.34%.
+## 📸 Project Preview
+
+### 1. Dashboard Aplikasi
+
+\<p align="center">
+&#x20; \<img src="static/dashboard.png" width="850" alt="Dashboard Airline Satisfaction">
+\</p>
+
+### 2. Perbandingan Akurasi Model
+
+\<p align="center">   \<img src="results/model_accuracy_comparison.png" width="700" alt="Model Accuracy Comparison"> \</p>
+
+### 3. Confusion Matrix
+
+\<p align="center">   \<img src="results/confusion_matrix_comparison.png" width="700" alt="Confusion Matrix Comparison"> \</p>
 
 ## Teknologi yang Digunakan
 
@@ -86,10 +106,12 @@ Airline-Satisfaction/
 │
 ├── results/
 │   ├── model_comparison.csv
+│   ├── model_accuracy_comparison.png
 │   └── confusion_matrix_comparison.png
 │
-├── static/
-└── templates/
+└── static/
+    ├── banner.png
+    └── dashboard.png
 ```
 
 ## Cara Menjalankan Project
@@ -140,5 +162,8 @@ Aplikasi berbasis Streamlit dikembangkan untuk memudahkan pengguna memasukkan da
 
 ---
 
-**Project:** Airline Passenger Satisfaction Prediction  
+**Project:** Airline Passenger Satisfaction Prediction
+
 **Repository:** [Airline-Satisfaction](https://github.com/mohammadrazyasaleh-design/Airline-Satisfaction)
+
+**Application:** [Open Streamlit App](https://airline-satisfaction-vaxhu7tck6magzmtgxgmqg.streamlit.app/)
